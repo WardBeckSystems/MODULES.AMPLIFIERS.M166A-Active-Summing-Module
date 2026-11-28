@@ -7,77 +7,78 @@
  "verified": null,
  "derived": true,
  "variant_of": "M166",
- "pins": [
-  {
-   "pin": "1",
-   "signal": "SUMMING IN 10KΩ",
-   "kind": "in",
-   "pair": "A1",
-   "polarity": "+",
-   "confidence": "variant",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M166/M166.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "2",
-   "signal": "SUMMING IN 10KΩ",
-   "kind": "in",
-   "pair": "A1",
-   "polarity": "-",
-   "confidence": "variant",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M166/M166.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "10",
-   "signal": "PREAMP OUT 1",
-   "kind": "out",
-   "pair": "A2",
-   "polarity": "+",
-   "confidence": "variant",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M166/M166.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "11",
-   "signal": "PREAMP OUT 1",
-   "kind": "out",
-   "pair": "A2",
-   "polarity": "-",
-   "confidence": "variant",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M166/M166.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "12",
-   "signal": "COMMON",
-   "kind": "ground",
-   "pair": null,
-   "polarity": null,
-   "confidence": "variant",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M166/M166.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "15",
-   "signal": "+48 V",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "variant",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M166/M166.rto144.json",
-   "page": 1
-  }
- ],
  "straps": [],
  "power": [],
  "sources": [
   "Engineering/RTO-144/M166/M166.rto144.json"
- ]
+ ],
+ "pins": [
+  {
+   "connector": "",
+   "pin": "1",
+   "signal": "INPUT",
+   "kind": "in",
+   "port": "A1",
+   "polarity": "+"
+  },
+  {
+   "connector": "",
+   "pin": "2",
+   "signal": "INPUT",
+   "kind": "in",
+   "port": "A1",
+   "polarity": "-"
+  },
+  {
+   "connector": "",
+   "pin": "10",
+   "signal": "OUTPUT #1",
+   "kind": "out",
+   "port": "B1",
+   "polarity": "+"
+  },
+  {
+   "connector": "",
+   "pin": "11",
+   "signal": "OUTPUT #1",
+   "kind": "out",
+   "port": "B1",
+   "polarity": "-"
+  },
+  {
+   "connector": "",
+   "pin": "12",
+   "signal": "COMMON",
+   "kind": "ground",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "13",
+   "signal": "OUTPUT #2",
+   "kind": "out",
+   "port": "B2",
+   "polarity": "+"
+  },
+  {
+   "connector": "",
+   "pin": "14",
+   "signal": "OUTPUT #2",
+   "kind": "out",
+   "port": "B2",
+   "polarity": "-"
+  },
+  {
+   "connector": "",
+   "pin": "15",
+   "signal": "VCC-AUDIO +48 V",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  }
+ ],
+ "built_from": {
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M166/M166.rto144.json"
+ }
 }
